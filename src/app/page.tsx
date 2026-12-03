@@ -11,16 +11,18 @@ import { LanguageProvider } from "@/lib/i18n";
 export default function Home() {
   return (
     <LanguageProvider>
-    <main className="min-h-screen bg-background text-foreground">
-      <Navbar />
-      <Hero />
-      <About />
-      <Skills />
-      <Projects />
-      <Experience />
-      <Contact />
-      <Footer />
-    </main>
+      <div className="min-h-screen bg-background text-foreground">
+        <Navbar />
+        <main id="main-content">
+          <Hero />
+          <About />
+          <Skills />
+          <Projects />
+          <Experience />
+          <Contact />
+        </main>
+        <Footer />
+      </div>
     </LanguageProvider>
   );
 }
